@@ -11,9 +11,9 @@ class Node:
           current = current.next
           yield value
 
-#creando una funcion principal
+# Creando una funcion principal
 def main():
-  #codigo de prueba 
+  # Codigo de prueba 
 
 
   # Testear nuestra clase nodo 
@@ -35,10 +35,10 @@ def main():
   #print (f"Node 02: D:{node_02.data} - N:{node_02.next}")
   #print (f"Node 03: D:{node_03.data} - N:{node_03.next}")
 
-  #list traversaol(recorrido de la lista)
+  # List traversal(recorrido de la lista)
   for node_value in node_01.iter():
     print(node_value)
 
-#invicando a main
+# Invocando a main
 if __name__ == "__main__":
   main()
